@@ -1,22 +1,25 @@
 [
   {
-    "id": "endfield-echo-2027-shanghai",
+    "id": "firefly-gz-40th-2027",
     "before": null,
     "after": {
-      "id": "endfield-echo-2027-shanghai",
-      "title": "2027明日方舟：终末地终末回响专场演出—镌字留声",
+      "id": "firefly-gz-40th-2027",
+      "title": "萤火虫动漫游戏嘉年华 广州站40th",
       "ip": [
-        "明日方舟：终末地"
+        "绝区零",
+        "阴阳师",
+        "崩坏：星穹铁道"
       ],
-      "type": "演出",
-      "city": "上海",
-      "venue": "上海世博展览馆H1馆",
+      "type": "漫展",
+      "city": "广州",
+      "venue": "琶洲保利世贸博览馆1-6号馆",
       "start_date": "2027-01-01",
       "end_date": "2027-01-03",
-      "ticket_time": "2026-11-29T19:00:00+08:00",
+      "ticket_time": null,
       "status": null,
       "ticket_url": null,
-      "official_url": "https://www.bilibili.com/opus/1275621113895845926?utm_source=chatgpt.com"
+      "notes": "每日09:00–17:00；上述IP为同人创作专区，不代表游戏官方参展。",
+      "official_url": "https://sina.cn/news/detail/5368426616852406.html?utm_source=chatgpt.com"
     }
   }
 ]
