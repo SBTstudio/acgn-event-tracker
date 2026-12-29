@@ -1,0 +1,2 @@
+# Agent instructions
+Read data/events.json or run python3 scripts/store.py --upcoming. Use --ip for filtering. Dates are China local dates; null means unknown. Official URLs are evidence references, not proof of current inventory. Do not invent missing data. Only authorized writers may apply verified patches. Preserve stable IDs across changes; never treat absent search results as cancellations. latest_updates.json holds the last nonempty change set; Git history preserves earlier changes.
