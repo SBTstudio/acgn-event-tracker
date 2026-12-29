@@ -1,0 +1,34 @@
+name: Apply verified event updates
+on:
+  workflow_dispatch:
+    inputs:
+      updates:
+        description: JSON array of verified event patches
+        required: true
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: event-writer
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Apply patches
+        env:
+          UPDATES: ${{ inputs.updates }}
+        run: |
+          printf '%s' "$UPDATES" > /tmp/updates.json
+          python scripts/store.py --update /tmp/updates.json
+          git config user.name event-tracker-bot
+          git config user.email event-tracker-bot@users.noreply.github.com
+          git add data/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update verified events'
+            git push
+          fi
