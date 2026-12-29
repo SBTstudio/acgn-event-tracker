@@ -1,25 +1,23 @@
 [
   {
-    "id": "firefly-gz-40th-2027",
+    "id": "shadowbladezero-concert-gz-2027",
     "before": null,
     "after": {
-      "id": "firefly-gz-40th-2027",
-      "title": "萤火虫动漫游戏嘉年华 广州站40th",
+      "id": "shadowbladezero-concert-gz-2027",
+      "title": "爱恨纵横·听音寻心《影之刃零》音乐会",
       "ip": [
-        "绝区零",
-        "阴阳师",
-        "崩坏：星穹铁道"
+        "影之刃零"
       ],
-      "type": "漫展",
+      "type": "音乐会",
       "city": "广州",
-      "venue": "琶洲保利世贸博览馆1-6号馆",
-      "start_date": "2027-01-01",
-      "end_date": "2027-01-03",
-      "ticket_time": null,
+      "venue": "广州白云国际会议中心世纪大会堂",
+      "start_date": "2027-01-08",
+      "end_date": "2027-01-09",
+      "ticket_time": "2026-12-25T12:15:00+08:00",
       "status": null,
       "ticket_url": null,
-      "notes": "每日09:00–17:00；上述IP为同人创作专区，不代表游戏官方参展。",
-      "official_url": "https://sina.cn/news/detail/5368426616852406.html?utm_source=chatgpt.com"
+      "notes": "两日演出时间均为19:30；上海、北京站日期待公布。",
+      "official_url": "https://www.sina.cn/news/detail/5379333340007954.html?utm_source=chatgpt.com"
     }
   }
 ]
